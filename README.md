@@ -10,7 +10,7 @@ Focusing on **Systems Programming, Embedded Firmware, Connected IoT Telemetry, a
 ---
 
 ### 🛠️ Core Competencies & Toolchain
-- **Systems & Application Engineering**: Rust, Tauri v2, Modern C++, Python 3, TypeScript, React 19, Node.js
+- **Systems & Application Engineering**: Rust, Tauri v2, Modern C++, Python 3, TypeScript, React 18, Node.js
 - **Firmware & Microcontrollers**: Embedded C, FreeRTOS, ESP32, ESP8266, ATmega328P, Arduino IDE, Keil µVision, Hardware Timers, ADC, UART, SPI, I2C
 - **Connected IoT & Telematics**: MQTT, WebSockets, GPS Telemetry (Neo-6M), Firebase Realtime DB, Modbus (RTU/TCP), TCP/IP
 - **Edge AI & Computer Vision**: OpenCV (Adaptive CLAHE, HOG Pedestrian Detection, MOG2), FastAPI, Telegram Bot API
@@ -36,7 +36,7 @@ Focusing on **Systems Programming, Embedded Firmware, Connected IoT Telemetry, a
   Lightweight Manifest V3 ad and tracker blocker extension for Chromium browsers using `declarativeNetRequest`.
 
 - 💳 **[KarSetu](https://github.com/athuls-engineer/karsetu-tax-autopay)**  
-  Interactive Indian tax calculator & UPI AutoPay workflow prototype built with React 19 and TypeScript.
+  Interactive Indian tax calculator & UPI AutoPay workflow prototype built with React 18 and TypeScript.
 
 - 🌐 **[Engineering Portfolio](https://github.com/athuls-engineer/athuls-engineer.github.io)**  
   Personal portfolio showcasing hardware schematics, firmware architectures, and live web applications ([Live Demo](https://athuls-engineer.github.io)).
