@@ -9,11 +9,6 @@ Focusing on **Systems Programming, Embedded Firmware, Connected IoT Telemetry, a
 
 ---
 
-### 💡 Modern Engineering Workflow & Transparent AI Collaboration
-I believe in honest, modern software development. I pair program with **Google Gemini** as an AI co-developer for rapid prototyping, architecture validation, and test generation, while maintaining deep hands-on control over low-level systems, firmware implementation, and hardware debugging.
-
----
-
 ### 🛠️ Core Competencies & Toolchain
 - **Systems & Application Engineering**: Rust, Tauri v2, Modern C++, Python 3, TypeScript, React 19, Node.js
 - **Firmware & Microcontrollers**: Embedded C, FreeRTOS, ESP32, ESP8266, ATmega328P, Arduino IDE, Keil µVision, Hardware Timers, ADC, UART, SPI, I2C
@@ -25,22 +20,22 @@ I believe in honest, modern software development. I pair program with **Google G
 
 ### 🚀 Featured Open-Source Projects
 
-- ⚡ **[SAMM — San Andreas Mod Manager](https://github.com/athuls-engineer/samm)** *(Co-built with Gemini)*  
+- ⚡ **[SAMM — San Andreas Mod Manager](https://github.com/athuls-engineer/samm)**  
   Desktop mod manager for GTA: San Andreas built with **Tauri v2, Rust & React**. Features transactional virtualized file linking, conflict detection, and crash isolation.
 
-- 🛡️ **[AegisGuard Android](https://github.com/athuls-engineer/aegisguard-android)** *(Co-built with Gemini)*  
+- 🛡️ **[AegisGuard Android](https://github.com/athuls-engineer/aegisguard-android)**  
   Local DNS sinkhole and ad blocker for Android utilizing native `VpnService` packet inspection — zero root required.
 
 - 🚌 **[Chakraa — Smart Bus Tracking & Telematics](https://github.com/athuls-engineer/chakraa-smart-bus-tracking-system)** *(Final Year B.Tech Capstone Project, Amrita Vishwa Vidyapeetham)*  
   Full-stack IoT transit tracking platform integrating ESP32 GPS telematics (Neo-6M via UART2), Firebase Realtime Database, and React Native.
 
-- 👁️ **[EdgeVision IoT](https://github.com/athuls-engineer/edgevision-iot)** *(Co-built with Gemini)*  
+- 👁️ **[EdgeVision IoT](https://github.com/athuls-engineer/edgevision-iot)**  
   Edge AI surveillance gateway with HOG pedestrian detection, adaptive CLAHE low-light enhancement, and automated Telegram alerts.
 
-- 🛡️ **[SpeedShield AdBlocker](https://github.com/athuls-engineer/speedshield-adblocker)** *(Co-built with Gemini)*  
+- 🛡️ **[SpeedShield AdBlocker](https://github.com/athuls-engineer/speedshield-adblocker)**  
   Lightweight Manifest V3 ad and tracker blocker extension for Chromium browsers using `declarativeNetRequest`.
 
-- 💳 **[KarSetu](https://github.com/athuls-engineer/karsetu-tax-autopay)** *(Co-built with Gemini)*  
+- 💳 **[KarSetu](https://github.com/athuls-engineer/karsetu-tax-autopay)**  
   Interactive Indian tax calculator & UPI AutoPay workflow prototype built with React 19 and TypeScript.
 
 - 🌐 **[Engineering Portfolio](https://github.com/athuls-engineer/athuls-engineer.github.io)**  
@@ -49,5 +44,5 @@ I believe in honest, modern software development. I pair program with **Google G
 ---
 
 <div align="center">
-  <sub>Athul S • Trivandrum, Kerala, India • Built with human curiosity & Google Gemini</sub>
+  <sub>Athul S • Trivandrum, Kerala, India • Uses Google Gemini as an AI pair-programming tool alongside hands-on engineering & hardware debugging</sub>
 </div>
